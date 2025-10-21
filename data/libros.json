@@ -1,0 +1,65 @@
+[
+    {
+        "id": 1,
+        "titulo": "Cien A\u00f1os de Soledad",
+        "autor": "Gabriel Garc\u00eda M\u00e1rquez",
+        "categoria": "Realismo m\u00e1gico",
+        "disponible": true
+    },
+    {
+        "id": 2,
+        "titulo": "1984",
+        "autor": "George Orwell",
+        "categoria": "Distop\u00eda",
+        "disponible": false
+    },
+    {
+        "id": 3,
+        "titulo": "Don Quijote de la Mancha",
+        "autor": "Miguel de Cervantes",
+        "categoria": "Cl\u00e1sico",
+        "disponible": true
+    },
+    {
+        "id": 4,
+        "titulo": "El Principito",
+        "autor": "Antoine de Saint-Exup\u00e9ry",
+        "categoria": "F\u00e1bula",
+        "disponible": true
+    },
+    {
+        "id": 5,
+        "titulo": "Cr\u00f3nica de una muerte anunciada",
+        "autor": "Gabriel Garc\u00eda M\u00e1rquez",
+        "categoria": "Novela",
+        "disponible": true
+    },
+    {
+        "id": 1,
+        "titulo": "Cien A\u00f1os de Soledad",
+        "autor": "Gabriel Garc\u00eda M\u00e1rquez",
+        "categoria": "Realismo m\u00e1gico",
+        "disponible": true
+    },
+    {
+        "id": 2,
+        "titulo": "1984",
+        "autor": "George Orwell",
+        "categoria": "Distop\u00eda",
+        "disponible": false
+    },
+    {
+        "id": 1,
+        "titulo": "Cien A\u00f1os de Soledad",
+        "autor": "Gabriel Garc\u00eda M\u00e1rquez",
+        "categoria": "Realismo m\u00e1gico",
+        "disponible": true
+    },
+    {
+        "id": 2,
+        "titulo": "1984",
+        "autor": "George Orwell",
+        "categoria": "Distop\u00eda",
+        "disponible": false
+    }
+]
